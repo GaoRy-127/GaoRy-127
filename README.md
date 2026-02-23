@@ -1,8 +1,6 @@
 # GaoRy-127
 
 __가형순(Ka Hyeong Soon)__
-  * 🌱배워가는 중.. 
-  * 👀Matlab을 이용한 공학문제 풀이:star2:
 
 <br/><br/>
 ## Degree
@@ -13,13 +11,17 @@ __가형순(Ka Hyeong Soon)__
 ## About me
   * Data Sci & Control Sys : __:star2:Matlab, Labview, Simulink__
   * Language: __Python , c__ 
-  * DeepLearning: __Tenserflow__(Nvidia딥러닝)🌱  
-  * Web: __HTML5, CSS, JavaScript__ (Learning Now!)🌱
-  * Working tools: __VS Code, Matlab, Colab__
-  * Working OS: __Windows__
+  * DeepLearning: __Tenserflow__(Nvidia딥러닝) , __Pytorch__
+    * Working tools: __VS Code, Matlab, Colab__
+  * Web: __HTML5, CSS, JavaScript__ (Learning Now!)
+  * Working OS: __Windows, Linux, MAC__
 <br/><br/> 
       
 ## Project
+   ### MS. project
+  * CFD using Physisc-Informed Neural Network(PINN)
+  * RL for UAM pat-planning
+  
   
    ### Matlab
   * [Newton Raphson Method](https://github.com/GaoRy-127/NewtonRaph)     
@@ -28,9 +30,7 @@ __가형순(Ka Hyeong Soon)__
    ### C 
   * [TicTacToe](https://github.com/GaoRy-127/TicTacToe)<br/>  
   
-   ### AeroSpace Project
-  * CFD using DeepLearning (On Working)
-  
+
    ### CapStone Design
   * Detection system for Blind(using RADAR,Arduino)
   
