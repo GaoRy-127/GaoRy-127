@@ -22,7 +22,7 @@ __가형순(Ka Hyeong Soon)__
   * CFD using Physisc-Informed Neural Network(PINN)
   * RL for UAM pat-planning
   
-     ### Matlab
+   ### Matlab
   * [Newton Raphson Method](https://github.com/GaoRy-127/NewtonRaph)     
   * [NGE](https://github.com/GaoRy-127/NGE)<br/>
   
