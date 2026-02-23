@@ -11,9 +11,9 @@ __가형순(Ka Hyeong Soon)__
 ## About me
   * Data Sci & Control Sys : __:star2:Matlab, Labview, Simulink__
   * Language: __Python , c__ 
-  * DeepLearning: __Tenserflow__(Nvidia딥러닝) , __Pytorch__
+  * DeepLearning: __Tenserflow, Pytorch__
     * Working tools: __VS Code, Matlab, Colab__
-  * Web: __HTML5, CSS, JavaScript__ (Learning Now!)
+  * Web: __HTML5, CSS, JavaScript__
   * Working OS: __Windows, Linux, MAC__
 <br/><br/> 
       
@@ -22,15 +22,13 @@ __가형순(Ka Hyeong Soon)__
   * CFD using Physisc-Informed Neural Network(PINN)
   * RL for UAM pat-planning
   
-  
-   ### Matlab
+     ### Matlab
   * [Newton Raphson Method](https://github.com/GaoRy-127/NewtonRaph)     
   * [NGE](https://github.com/GaoRy-127/NGE)<br/>
   
    ### C 
   * [TicTacToe](https://github.com/GaoRy-127/TicTacToe)<br/>  
   
-
    ### CapStone Design
   * Detection system for Blind(using RADAR,Arduino)
   
