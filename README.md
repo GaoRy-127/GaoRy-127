@@ -15,10 +15,10 @@ __가형순(Ka Hyeong Soon)__
 ## About me
   * Language: __:star2:Python:star2:, c__
   * AI, DeepLearning: __Tenserflow, Pytorch__
-    * Working tools: __VS Code, Matlab__
-  * Control Sys : __:star2:Matlab, Labview, Simulink__
-  * Web: __HTML5, CSS, JavaScript__
-  * Working OS: __Windows, Linux, MAC__
+  * Control Sys : __:star2:Matlab__, Simulink, Labview
+  * Web: HTML5, CSS, JavaScript
+  * Working tools: VS Code, VibeCode tools, Matlab
+  * Working OS: Windows, Linux, MAC
 <br/><br/> 
       
 ## Project
