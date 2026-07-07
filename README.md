@@ -3,21 +3,29 @@
 __가형순(Ka Hyeong Soon)__
 
 <br/><br/>
+## Work
+  * (2025 ~ ) Post Master researcher at [Korea Institute of Science and Technology Information](https://www.kisti.re.kr/eng/), KISTI 
+  
+<br/><br/>
 ## Degree
   * (2023 ~ 2025) Master of AeroSpace Eng. at [Aerospace Robotics and Mechatronics Lab](https://sites.google.com/view/armlab), JBNU :rocket:
   * (2017 ~ 2023) B.S of AeroSpace Engineering at [Jeonbuk national university-AeroSpaceEngineering](https://aerospace.jbnu.ac.kr/aerospace/index.do) :rocket:
 
 <br/><br/>
 ## About me
-  * Data Sci & Control Sys : __:star2:Matlab, Labview, Simulink__
-  * Language: __Python , c__ 
-  * DeepLearning: __Tenserflow, Pytorch__
-    * Working tools: __VS Code, Matlab, Colab__
+  * Language: __:star2:Python:star2:, c__
+  * AI, DeepLearning: __Tenserflow, Pytorch__
+    * Working tools: __VS Code, Matlab__
+  * Control Sys : __:star2:Matlab, Labview, Simulink__
   * Web: __HTML5, CSS, JavaScript__
   * Working OS: __Windows, Linux, MAC__
 <br/><br/> 
       
 ## Project
+   ### Co-scientist Agent (GAPAGO)
+  * __Research Gap finding Agent__
+  * RL for UAM pat-planning
+    
    ### MS. project
   * CFD using Physisc-Informed Neural Network(PINN)
   * RL for UAM pat-planning
