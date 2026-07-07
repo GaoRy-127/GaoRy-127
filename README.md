@@ -24,7 +24,6 @@ __가형순(Ka Hyeong Soon)__
 ## Project
    ### Co-scientist Agent (GAPAGO)
   * __Research Gap finding Agent__
-  * RL for UAM pat-planning
     
    ### MS. project
   * CFD using Physisc-Informed Neural Network(PINN)
